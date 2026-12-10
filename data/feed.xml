@@ -3,7 +3,1232 @@
 <title>Flock Hammer: newly mapped cameras</title>
 <link>https://openstreetmap.org</link>
 <description>ALPR cameras added to OpenStreetMap, detected by the nightly export.</description>
-<lastBuildDate>Wed, 09 Dec 2026 21:28:21 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 23:11:16 GMT</lastBuildDate>
+<item>
+<title>Flock Safety camera in Texas</title>
+<link>/#map=17/31.73823/-99.94728&amp;cam=14473401101</link>
+<guid isPermaLink="false">osm-node-14473401101</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>31.73823, -99.94728 — https://www.openstreetmap.org/node/14473401101</description>
+</item>
+<item>
+<title>Flock Safety camera in Texas</title>
+<link>/#map=17/29.48881/-98.33551&amp;cam=14473448101</link>
+<guid isPermaLink="false">osm-node-14473448101</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>29.48881, -98.33551 — https://www.openstreetmap.org/node/14473448101</description>
+</item>
+<item>
+<title>Flock Safety camera in Texas</title>
+<link>/#map=17/30.50378/-97.64534&amp;cam=14475910601</link>
+<guid isPermaLink="false">osm-node-14475910601</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>30.50378, -97.64534 — https://www.openstreetmap.org/node/14475910601</description>
+</item>
+<item>
+<title>Flock Safety camera in Texas</title>
+<link>/#map=17/30.16806/-97.91243&amp;cam=14475953702</link>
+<guid isPermaLink="false">osm-node-14475953702</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>30.16806, -97.91243 — https://www.openstreetmap.org/node/14475953702</description>
+</item>
+<item>
+<title>Leonardo camera in Texas</title>
+<link>/#map=17/28.96092/-95.35509&amp;cam=14477280401</link>
+<guid isPermaLink="false">osm-node-14477280401</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>28.96092, -95.35509 — https://www.openstreetmap.org/node/14477280401</description>
+</item>
+<item>
+<title>Leonardo camera in Texas</title>
+<link>/#map=17/28.96092/-95.35509&amp;cam=14477280601</link>
+<guid isPermaLink="false">osm-node-14477280601</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>28.96092, -95.35509 — https://www.openstreetmap.org/node/14477280601</description>
+</item>
+<item>
+<title>Leonardo camera in Texas</title>
+<link>/#map=17/28.98225/-95.37678&amp;cam=14477286001</link>
+<guid isPermaLink="false">osm-node-14477286001</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>28.98225, -95.37678 — https://www.openstreetmap.org/node/14477286001</description>
+</item>
+<item>
+<title>Leonardo camera in Texas</title>
+<link>/#map=17/28.98225/-95.37678&amp;cam=14477286002</link>
+<guid isPermaLink="false">osm-node-14477286002</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>28.98225, -95.37678 — https://www.openstreetmap.org/node/14477286002</description>
+</item>
+<item>
+<title>Flock Safety camera in Florida</title>
+<link>/#map=17/28.45910/-82.49251&amp;cam=14475230201</link>
+<guid isPermaLink="false">osm-node-14475230201</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>28.45910, -82.49251 — https://www.openstreetmap.org/node/14475230201</description>
+</item>
+<item>
+<title>Flock Safety camera in Florida</title>
+<link>/#map=17/28.46039/-82.49420&amp;cam=14475513102</link>
+<guid isPermaLink="false">osm-node-14475513102</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>28.46039, -82.49420 — https://www.openstreetmap.org/node/14475513102</description>
+</item>
+<item>
+<title>Flock Safety camera in California</title>
+<link>/#map=17/37.85613/-122.25963&amp;cam=14473692701</link>
+<guid isPermaLink="false">osm-node-14473692701</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>37.85613, -122.25963 — https://www.openstreetmap.org/node/14473692701</description>
+</item>
+<item>
+<title>Flock Safety camera in California</title>
+<link>/#map=17/37.27505/-121.74655&amp;cam=14473772001</link>
+<guid isPermaLink="false">osm-node-14473772001</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>37.27505, -121.74655 — https://www.openstreetmap.org/node/14473772001</description>
+</item>
+<item>
+<title>Flock Safety camera in California</title>
+<link>/#map=17/37.27532/-121.74638&amp;cam=14473772101</link>
+<guid isPermaLink="false">osm-node-14473772101</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>37.27532, -121.74638 — https://www.openstreetmap.org/node/14473772101</description>
+</item>
+<item>
+<title>Flock Safety camera in California</title>
+<link>/#map=17/37.27468/-121.74551&amp;cam=14473775001</link>
+<guid isPermaLink="false">osm-node-14473775001</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>37.27468, -121.74551 — https://www.openstreetmap.org/node/14473775001</description>
+</item>
+<item>
+<title>Flock Safety camera in California</title>
+<link>/#map=17/33.71422/-117.77840&amp;cam=14473907701</link>
+<guid isPermaLink="false">osm-node-14473907701</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.71422, -117.77840 — https://www.openstreetmap.org/node/14473907701</description>
+</item>
+<item>
+<title>Flock Safety camera in California</title>
+<link>/#map=17/37.85334/-121.97874&amp;cam=14473991781</link>
+<guid isPermaLink="false">osm-node-14473991781</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>37.85334, -121.97874 — https://www.openstreetmap.org/node/14473991781</description>
+</item>
+<item>
+<title>Flock Safety camera in California</title>
+<link>/#map=17/34.06262/-118.37525&amp;cam=14474428701</link>
+<guid isPermaLink="false">osm-node-14474428701</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>34.06262, -118.37525 — https://www.openstreetmap.org/node/14474428701</description>
+</item>
+<item>
+<title>Flock Safety camera in California</title>
+<link>/#map=17/34.06234/-118.37420&amp;cam=14474428702</link>
+<guid isPermaLink="false">osm-node-14474428702</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>34.06234, -118.37420 — https://www.openstreetmap.org/node/14474428702</description>
+</item>
+<item>
+<title>Motorola Solutions camera in California</title>
+<link>/#map=17/37.94380/-122.33097&amp;cam=14475229501</link>
+<guid isPermaLink="false">osm-node-14475229501</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>37.94380, -122.33097 — https://www.openstreetmap.org/node/14475229501</description>
+</item>
+<item>
+<title>Motorola Solutions camera in California</title>
+<link>/#map=17/37.63402/-120.99431&amp;cam=14476716501</link>
+<guid isPermaLink="false">osm-node-14476716501</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>37.63402, -120.99431 — https://www.openstreetmap.org/node/14476716501</description>
+</item>
+<item>
+<title>Flock Safety camera in California</title>
+<link>/#map=17/33.87587/-118.21477&amp;cam=14476720801</link>
+<guid isPermaLink="false">osm-node-14476720801</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.87587, -118.21477 — https://www.openstreetmap.org/node/14476720801</description>
+</item>
+<item>
+<title>Flock Safety camera in California</title>
+<link>/#map=17/32.71438/-117.05056&amp;cam=14476970701</link>
+<guid isPermaLink="false">osm-node-14476970701</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.71438, -117.05056 — https://www.openstreetmap.org/node/14476970701</description>
+</item>
+<item>
+<title>Axis Communications camera in California</title>
+<link>/#map=17/32.71441/-117.05036&amp;cam=14477085901</link>
+<guid isPermaLink="false">osm-node-14477085901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.71441, -117.05036 — https://www.openstreetmap.org/node/14477085901</description>
+</item>
+<item>
+<title>Motorola Solutions camera in California</title>
+<link>/#map=17/34.09217/-117.43574&amp;cam=14477099701</link>
+<guid isPermaLink="false">osm-node-14477099701</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>34.09217, -117.43574 — https://www.openstreetmap.org/node/14477099701</description>
+</item>
+<item>
+<title>Motorola Solutions camera in California</title>
+<link>/#map=17/34.09212/-117.43569&amp;cam=14477100401</link>
+<guid isPermaLink="false">osm-node-14477100401</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>34.09212, -117.43569 — https://www.openstreetmap.org/node/14477100401</description>
+</item>
+<item>
+<title>Motorola Solutions camera in California</title>
+<link>/#map=17/34.09211/-117.43575&amp;cam=14477102201</link>
+<guid isPermaLink="false">osm-node-14477102201</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>34.09211, -117.43575 — https://www.openstreetmap.org/node/14477102201</description>
+</item>
+<item>
+<title>Motorola Solutions camera in California</title>
+<link>/#map=17/34.09215/-117.43577&amp;cam=14477102601</link>
+<guid isPermaLink="false">osm-node-14477102601</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>34.09215, -117.43577 — https://www.openstreetmap.org/node/14477102601</description>
+</item>
+<item>
+<title>Genetec camera in California</title>
+<link>/#map=17/32.71434/-117.05060&amp;cam=14477112001</link>
+<guid isPermaLink="false">osm-node-14477112001</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.71434, -117.05060 — https://www.openstreetmap.org/node/14477112001</description>
+</item>
+<item>
+<title>Leonardo camera in California (Simon Property Group)</title>
+<link>/#map=17/32.71390/-117.05050&amp;cam=14477113001</link>
+<guid isPermaLink="false">osm-node-14477113001</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.71390, -117.05050 — https://www.openstreetmap.org/node/14477113001</description>
+</item>
+<item>
+<title>Neology, Inc. camera in California (The Home Depot)</title>
+<link>/#map=17/32.71441/-117.05056&amp;cam=14477114701</link>
+<guid isPermaLink="false">osm-node-14477114701</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.71441, -117.05056 — https://www.openstreetmap.org/node/14477114701</description>
+</item>
+<item>
+<title>Flock Safety camera in California</title>
+<link>/#map=17/37.93623/-121.24988&amp;cam=14478128901</link>
+<guid isPermaLink="false">osm-node-14478128901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>37.93623, -121.24988 — https://www.openstreetmap.org/node/14478128901</description>
+</item>
+<item>
+<title>Axis Communications camera in California</title>
+<link>/#map=17/37.93623/-121.24988&amp;cam=14478223301</link>
+<guid isPermaLink="false">osm-node-14478223301</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>37.93623, -121.24988 — https://www.openstreetmap.org/node/14478223301</description>
+</item>
+<item>
+<title>Motorola Solutions camera in California</title>
+<link>/#map=17/37.93623/-121.24988&amp;cam=14478795601</link>
+<guid isPermaLink="false">osm-node-14478795601</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>37.93623, -121.24988 — https://www.openstreetmap.org/node/14478795601</description>
+</item>
+<item>
+<title>Flock Safety camera in California</title>
+<link>/#map=17/37.93018/-121.24658&amp;cam=14478799401</link>
+<guid isPermaLink="false">osm-node-14478799401</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>37.93018, -121.24658 — https://www.openstreetmap.org/node/14478799401</description>
+</item>
+<item>
+<title>Neology, Inc. camera in California</title>
+<link>/#map=17/37.77759/-121.20476&amp;cam=14478806901</link>
+<guid isPermaLink="false">osm-node-14478806901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>37.77759, -121.20476 — https://www.openstreetmap.org/node/14478806901</description>
+</item>
+<item>
+<title>Rekor camera in California</title>
+<link>/#map=17/37.77763/-121.20474&amp;cam=14478807601</link>
+<guid isPermaLink="false">osm-node-14478807601</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>37.77763, -121.20474 — https://www.openstreetmap.org/node/14478807601</description>
+</item>
+<item>
+<title>Genetec camera in California</title>
+<link>/#map=17/34.06222/-118.37408&amp;cam=14478828301</link>
+<guid isPermaLink="false">osm-node-14478828301</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>34.06222, -118.37408 — https://www.openstreetmap.org/node/14478828301</description>
+</item>
+<item>
+<title>Genetec camera in California</title>
+<link>/#map=17/34.06183/-118.37299&amp;cam=14478833501</link>
+<guid isPermaLink="false">osm-node-14478833501</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>34.06183, -118.37299 — https://www.openstreetmap.org/node/14478833501</description>
+</item>
+<item>
+<title>Genetec camera in California</title>
+<link>/#map=17/34.06245/-118.37516&amp;cam=14478834501</link>
+<guid isPermaLink="false">osm-node-14478834501</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>34.06245, -118.37516 — https://www.openstreetmap.org/node/14478834501</description>
+</item>
+<item>
+<title>Genetec camera in California</title>
+<link>/#map=17/34.06252/-118.37516&amp;cam=14478845901</link>
+<guid isPermaLink="false">osm-node-14478845901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>34.06252, -118.37516 — https://www.openstreetmap.org/node/14478845901</description>
+</item>
+<item>
+<title>Flock Safety camera in Texas</title>
+<link>/#map=17/32.74592/-96.85574&amp;cam=14473296835</link>
+<guid isPermaLink="false">osm-node-14473296835</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.74592, -96.85574 — https://www.openstreetmap.org/node/14473296835</description>
+</item>
+<item>
+<title>Flock Safety camera in Texas</title>
+<link>/#map=17/32.74631/-96.85296&amp;cam=14473327195</link>
+<guid isPermaLink="false">osm-node-14473327195</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.74631, -96.85296 — https://www.openstreetmap.org/node/14473327195</description>
+</item>
+<item>
+<title>Axis Communications camera in Arkansas</title>
+<link>/#map=17/35.84916/-90.67247&amp;cam=14473772797</link>
+<guid isPermaLink="false">osm-node-14473772797</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.84916, -90.67247 — https://www.openstreetmap.org/node/14473772797</description>
+</item>
+<item>
+<title>Axis Communications camera in Arkansas</title>
+<link>/#map=17/35.84063/-90.66879&amp;cam=14473772798</link>
+<guid isPermaLink="false">osm-node-14473772798</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.84063, -90.66879 — https://www.openstreetmap.org/node/14473772798</description>
+</item>
+<item>
+<title>Flock Safety camera in Oklahoma</title>
+<link>/#map=17/35.33422/-97.51186&amp;cam=14474132201</link>
+<guid isPermaLink="false">osm-node-14474132201</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.33422, -97.51186 — https://www.openstreetmap.org/node/14474132201</description>
+</item>
+<item>
+<title>Flock Safety camera in Oklahoma</title>
+<link>/#map=17/35.33412/-97.49466&amp;cam=14474134001</link>
+<guid isPermaLink="false">osm-node-14474134001</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.33412, -97.49466 — https://www.openstreetmap.org/node/14474134001</description>
+</item>
+<item>
+<title>Flock Safety camera in Texas</title>
+<link>/#map=17/32.75785/-97.33129&amp;cam=14474140301</link>
+<guid isPermaLink="false">osm-node-14474140301</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.75785, -97.33129 — https://www.openstreetmap.org/node/14474140301</description>
+</item>
+<item>
+<title>Flock Safety camera in Texas</title>
+<link>/#map=17/32.75829/-97.33061&amp;cam=14474140302</link>
+<guid isPermaLink="false">osm-node-14474140302</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.75829, -97.33061 — https://www.openstreetmap.org/node/14474140302</description>
+</item>
+<item>
+<title>Flock Safety camera in Texas</title>
+<link>/#map=17/32.75856/-97.32987&amp;cam=14474141301</link>
+<guid isPermaLink="false">osm-node-14474141301</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.75856, -97.32987 — https://www.openstreetmap.org/node/14474141301</description>
+</item>
+<item>
+<title>Flock Safety camera in Texas</title>
+<link>/#map=17/32.75749/-97.33224&amp;cam=14474141401</link>
+<guid isPermaLink="false">osm-node-14474141401</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.75749, -97.33224 — https://www.openstreetmap.org/node/14474141401</description>
+</item>
+<item>
+<title>Flock Safety camera in Oklahoma</title>
+<link>/#map=17/35.34881/-97.46807&amp;cam=14476144504</link>
+<guid isPermaLink="false">osm-node-14476144504</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.34881, -97.46807 — https://www.openstreetmap.org/node/14476144504</description>
+</item>
+<item>
+<title>Flock Safety camera in Illinois</title>
+<link>/#map=17/37.82121/-88.92779&amp;cam=14477169602</link>
+<guid isPermaLink="false">osm-node-14477169602</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>37.82121, -88.92779 — https://www.openstreetmap.org/node/14477169602</description>
+</item>
+<item>
+<title>Flock Safety camera in Texas</title>
+<link>/#map=17/33.65671/-96.60409&amp;cam=14477462801</link>
+<guid isPermaLink="false">osm-node-14477462801</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.65671, -96.60409 — https://www.openstreetmap.org/node/14477462801</description>
+</item>
+<item>
+<title>Flock Safety camera in Texas</title>
+<link>/#map=17/32.72311/-96.90887&amp;cam=14477831601</link>
+<guid isPermaLink="false">osm-node-14477831601</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.72311, -96.90887 — https://www.openstreetmap.org/node/14477831601</description>
+</item>
+<item>
+<title>Flock Safety camera in Mississippi</title>
+<link>/#map=17/32.75815/-89.10558&amp;cam=14478831001</link>
+<guid isPermaLink="false">osm-node-14478831001</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.75815, -89.10558 — https://www.openstreetmap.org/node/14478831001</description>
+</item>
+<item>
+<title>Flock Safety camera in Mississippi</title>
+<link>/#map=17/32.76839/-89.10045&amp;cam=14478846901</link>
+<guid isPermaLink="false">osm-node-14478846901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.76839, -89.10045 — https://www.openstreetmap.org/node/14478846901</description>
+</item>
+<item>
+<title>Motorola Solutions camera in Alabama</title>
+<link>/#map=17/34.76188/-86.57943&amp;cam=14473662514</link>
+<guid isPermaLink="false">osm-node-14473662514</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>34.76188, -86.57943 — https://www.openstreetmap.org/node/14473662514</description>
+</item>
+<item>
+<title>Motorola Solutions camera in Alabama</title>
+<link>/#map=17/34.76219/-86.57908&amp;cam=14473662515</link>
+<guid isPermaLink="false">osm-node-14473662515</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>34.76219, -86.57908 — https://www.openstreetmap.org/node/14473662515</description>
+</item>
+<item>
+<title>Motorola Solutions camera in Alabama</title>
+<link>/#map=17/34.76091/-86.57928&amp;cam=14473662516</link>
+<guid isPermaLink="false">osm-node-14473662516</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>34.76091, -86.57928 — https://www.openstreetmap.org/node/14473662516</description>
+</item>
+<item>
+<title>Motorola Solutions camera in Alabama</title>
+<link>/#map=17/32.36109/-86.29129&amp;cam=14473698645</link>
+<guid isPermaLink="false">osm-node-14473698645</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.36109, -86.29129 — https://www.openstreetmap.org/node/14473698645</description>
+</item>
+<item>
+<title>Motorola Solutions camera in Alabama</title>
+<link>/#map=17/32.36112/-86.29127&amp;cam=14473698646</link>
+<guid isPermaLink="false">osm-node-14473698646</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.36112, -86.29127 — https://www.openstreetmap.org/node/14473698646</description>
+</item>
+<item>
+<title>Motorola Solutions camera in Alabama</title>
+<link>/#map=17/32.36601/-86.29146&amp;cam=14473698647</link>
+<guid isPermaLink="false">osm-node-14473698647</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.36601, -86.29146 — https://www.openstreetmap.org/node/14473698647</description>
+</item>
+<item>
+<title>Motorola Solutions camera in Alabama</title>
+<link>/#map=17/32.36604/-86.29143&amp;cam=14473698648</link>
+<guid isPermaLink="false">osm-node-14473698648</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.36604, -86.29143 — https://www.openstreetmap.org/node/14473698648</description>
+</item>
+<item>
+<title>Motorola Solutions camera in Alabama</title>
+<link>/#map=17/32.36559/-86.29632&amp;cam=14473698649</link>
+<guid isPermaLink="false">osm-node-14473698649</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>32.36559, -86.29632 — https://www.openstreetmap.org/node/14473698649</description>
+</item>
+<item>
+<title>Verkada Inc. camera in North Carolina</title>
+<link>/#map=17/36.05220/-79.80688&amp;cam=14474257801</link>
+<guid isPermaLink="false">osm-node-14474257801</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>36.05220, -79.80688 — https://www.openstreetmap.org/node/14474257801</description>
+</item>
+<item>
+<title>Verkada Inc. camera in North Carolina</title>
+<link>/#map=17/36.05218/-79.80657&amp;cam=14474257901</link>
+<guid isPermaLink="false">osm-node-14474257901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>36.05218, -79.80657 — https://www.openstreetmap.org/node/14474257901</description>
+</item>
+<item>
+<title>Verkada Inc. camera in North Carolina</title>
+<link>/#map=17/36.05228/-79.80647&amp;cam=14474257902</link>
+<guid isPermaLink="false">osm-node-14474257902</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>36.05228, -79.80647 — https://www.openstreetmap.org/node/14474257902</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/33.41545/-84.16275&amp;cam=14474629402</link>
+<guid isPermaLink="false">osm-node-14474629402</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.41545, -84.16275 — https://www.openstreetmap.org/node/14474629402</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/33.41656/-84.16360&amp;cam=14474629403</link>
+<guid isPermaLink="false">osm-node-14474629403</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.41656, -84.16360 — https://www.openstreetmap.org/node/14474629403</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/33.41454/-84.16010&amp;cam=14474629501</link>
+<guid isPermaLink="false">osm-node-14474629501</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.41454, -84.16010 — https://www.openstreetmap.org/node/14474629501</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/33.41446/-84.15684&amp;cam=14474662401</link>
+<guid isPermaLink="false">osm-node-14474662401</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.41446, -84.15684 — https://www.openstreetmap.org/node/14474662401</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/33.37665/-84.15678&amp;cam=14474682301</link>
+<guid isPermaLink="false">osm-node-14474682301</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.37665, -84.15678 — https://www.openstreetmap.org/node/14474682301</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/33.35209/-84.14921&amp;cam=14474683001</link>
+<guid isPermaLink="false">osm-node-14474683001</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.35209, -84.14921 — https://www.openstreetmap.org/node/14474683001</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/33.39026/-84.17310&amp;cam=14474683002</link>
+<guid isPermaLink="false">osm-node-14474683002</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.39026, -84.17310 — https://www.openstreetmap.org/node/14474683002</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/33.38202/-84.18701&amp;cam=14474685301</link>
+<guid isPermaLink="false">osm-node-14474685301</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.38202, -84.18701 — https://www.openstreetmap.org/node/14474685301</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/33.38629/-84.14737&amp;cam=14474707101</link>
+<guid isPermaLink="false">osm-node-14474707101</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.38629, -84.14737 — https://www.openstreetmap.org/node/14474707101</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/33.41200/-84.19906&amp;cam=14474740701</link>
+<guid isPermaLink="false">osm-node-14474740701</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.41200, -84.19906 — https://www.openstreetmap.org/node/14474740701</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/33.34146/-84.17687&amp;cam=14474746501</link>
+<guid isPermaLink="false">osm-node-14474746501</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.34146, -84.17687 — https://www.openstreetmap.org/node/14474746501</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/33.34720/-84.17910&amp;cam=14474747901</link>
+<guid isPermaLink="false">osm-node-14474747901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.34720, -84.17910 — https://www.openstreetmap.org/node/14474747901</description>
+</item>
+<item>
+<title>Flock Safety camera in Tennessee</title>
+<link>/#map=17/35.78452/-83.98608&amp;cam=14475904202</link>
+<guid isPermaLink="false">osm-node-14475904202</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.78452, -83.98608 — https://www.openstreetmap.org/node/14475904202</description>
+</item>
+<item>
+<title>Flock Safety camera in Alabama</title>
+<link>/#map=17/33.52508/-86.77111&amp;cam=14476019201</link>
+<guid isPermaLink="false">osm-node-14476019201</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.52508, -86.77111 — https://www.openstreetmap.org/node/14476019201</description>
+</item>
+<item>
+<title>Flock Safety camera in Alabama</title>
+<link>/#map=17/33.52228/-86.77200&amp;cam=14476030601</link>
+<guid isPermaLink="false">osm-node-14476030601</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.52228, -86.77200 — https://www.openstreetmap.org/node/14476030601</description>
+</item>
+<item>
+<title>Genetec camera in Alabama</title>
+<link>/#map=17/33.52233/-86.77199&amp;cam=14476049401</link>
+<guid isPermaLink="false">osm-node-14476049401</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.52233, -86.77199 — https://www.openstreetmap.org/node/14476049401</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/33.43604/-84.14777&amp;cam=14476282401</link>
+<guid isPermaLink="false">osm-node-14476282401</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.43604, -84.14777 — https://www.openstreetmap.org/node/14476282401</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/33.42628/-84.14532&amp;cam=14476282402</link>
+<guid isPermaLink="false">osm-node-14476282402</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.42628, -84.14532 — https://www.openstreetmap.org/node/14476282402</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/33.42185/-84.15304&amp;cam=14476304201</link>
+<guid isPermaLink="false">osm-node-14476304201</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.42185, -84.15304 — https://www.openstreetmap.org/node/14476304201</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/33.41780/-84.15263&amp;cam=14476318901</link>
+<guid isPermaLink="false">osm-node-14476318901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.41780, -84.15263 — https://www.openstreetmap.org/node/14476318901</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/33.73451/-84.21379&amp;cam=14476968201</link>
+<guid isPermaLink="false">osm-node-14476968201</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.73451, -84.21379 — https://www.openstreetmap.org/node/14476968201</description>
+</item>
+<item>
+<title>Genetec camera in North Carolina</title>
+<link>/#map=17/35.79101/-78.80980&amp;cam=14477036901</link>
+<guid isPermaLink="false">osm-node-14477036901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.79101, -78.80980 — https://www.openstreetmap.org/node/14477036901</description>
+</item>
+<item>
+<title>Flock Safety camera in North Carolina</title>
+<link>/#map=17/35.78336/-78.81013&amp;cam=14477036902</link>
+<guid isPermaLink="false">osm-node-14477036902</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.78336, -78.81013 — https://www.openstreetmap.org/node/14477036902</description>
+</item>
+<item>
+<title>Verkada Inc. camera in North Carolina</title>
+<link>/#map=17/35.79197/-78.81171&amp;cam=14477037501</link>
+<guid isPermaLink="false">osm-node-14477037501</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.79197, -78.81171 — https://www.openstreetmap.org/node/14477037501</description>
+</item>
+<item>
+<title>Verkada Inc. camera in North Carolina</title>
+<link>/#map=17/35.80174/-78.79413&amp;cam=14477039101</link>
+<guid isPermaLink="false">osm-node-14477039101</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.80174, -78.79413 — https://www.openstreetmap.org/node/14477039101</description>
+</item>
+<item>
+<title>Flock Safety camera in North Carolina</title>
+<link>/#map=17/35.80000/-78.79465&amp;cam=14477040201</link>
+<guid isPermaLink="false">osm-node-14477040201</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.80000, -78.79465 — https://www.openstreetmap.org/node/14477040201</description>
+</item>
+<item>
+<title>Flock Safety camera in North Carolina</title>
+<link>/#map=17/35.79874/-78.79584&amp;cam=14477040901</link>
+<guid isPermaLink="false">osm-node-14477040901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.79874, -78.79584 — https://www.openstreetmap.org/node/14477040901</description>
+</item>
+<item>
+<title>Flock Safety camera in North Carolina</title>
+<link>/#map=17/35.79862/-78.79598&amp;cam=14477041001</link>
+<guid isPermaLink="false">osm-node-14477041001</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.79862, -78.79598 — https://www.openstreetmap.org/node/14477041001</description>
+</item>
+<item>
+<title>Flock Safety camera in North Carolina</title>
+<link>/#map=17/35.78352/-78.81018&amp;cam=14477043901</link>
+<guid isPermaLink="false">osm-node-14477043901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.78352, -78.81018 — https://www.openstreetmap.org/node/14477043901</description>
+</item>
+<item>
+<title>Flock Safety camera in Tennessee</title>
+<link>/#map=17/36.06492/-86.64710&amp;cam=14477044301</link>
+<guid isPermaLink="false">osm-node-14477044301</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>36.06492, -86.64710 — https://www.openstreetmap.org/node/14477044301</description>
+</item>
+<item>
+<title>Flock Safety camera in North Carolina</title>
+<link>/#map=17/35.78306/-78.78327&amp;cam=14477089301</link>
+<guid isPermaLink="false">osm-node-14477089301</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.78306, -78.78327 — https://www.openstreetmap.org/node/14477089301</description>
+</item>
+<item>
+<title>Flock Safety camera in North Carolina</title>
+<link>/#map=17/35.78300/-78.78129&amp;cam=14477090801</link>
+<guid isPermaLink="false">osm-node-14477090801</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.78300, -78.78129 — https://www.openstreetmap.org/node/14477090801</description>
+</item>
+<item>
+<title>Flock Safety camera in North Carolina</title>
+<link>/#map=17/35.78310/-78.78117&amp;cam=14477092601</link>
+<guid isPermaLink="false">osm-node-14477092601</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.78310, -78.78117 — https://www.openstreetmap.org/node/14477092601</description>
+</item>
+<item>
+<title>Flock Safety camera in North Carolina</title>
+<link>/#map=17/35.77588/-78.76426&amp;cam=14477097801</link>
+<guid isPermaLink="false">osm-node-14477097801</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.77588, -78.76426 — https://www.openstreetmap.org/node/14477097801</description>
+</item>
+<item>
+<title>Flock Safety camera in North Carolina</title>
+<link>/#map=17/35.77595/-78.76426&amp;cam=14477097802</link>
+<guid isPermaLink="false">osm-node-14477097802</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.77595, -78.76426 — https://www.openstreetmap.org/node/14477097802</description>
+</item>
+<item>
+<title>Motorola Solutions camera in North Carolina</title>
+<link>/#map=17/35.77504/-78.76542&amp;cam=14477099801</link>
+<guid isPermaLink="false">osm-node-14477099801</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.77504, -78.76542 — https://www.openstreetmap.org/node/14477099801</description>
+</item>
+<item>
+<title>Motorola Solutions camera in Tennessee</title>
+<link>/#map=17/35.38496/-85.10849&amp;cam=14477252701</link>
+<guid isPermaLink="false">osm-node-14477252701</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.38496, -85.10849 — https://www.openstreetmap.org/node/14477252701</description>
+</item>
+<item>
+<title>Flock Safety camera in Georgia</title>
+<link>/#map=17/34.02159/-84.35906&amp;cam=14477533001</link>
+<guid isPermaLink="false">osm-node-14477533001</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>34.02159, -84.35906 — https://www.openstreetmap.org/node/14477533001</description>
+</item>
+<item>
+<title>Flock Safety camera in Tennessee</title>
+<link>/#map=17/35.89570/-84.51774&amp;cam=14478794503</link>
+<guid isPermaLink="false">osm-node-14478794503</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>35.89570, -84.51774 — https://www.openstreetmap.org/node/14478794503</description>
+</item>
+<item>
+<title>Neology, Inc. camera in Alabama</title>
+<link>/#map=17/33.49668/-86.87775&amp;cam=14478889301</link>
+<guid isPermaLink="false">osm-node-14478889301</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.49668, -86.87775 — https://www.openstreetmap.org/node/14478889301</description>
+</item>
+<item>
+<title>Flock Safety camera in Alabama</title>
+<link>/#map=17/33.49697/-86.87819&amp;cam=14478890302</link>
+<guid isPermaLink="false">osm-node-14478890302</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.49697, -86.87819 — https://www.openstreetmap.org/node/14478890302</description>
+</item>
+<item>
+<title>Axis Communications camera in Alabama</title>
+<link>/#map=17/33.49756/-86.87883&amp;cam=14478890901</link>
+<guid isPermaLink="false">osm-node-14478890901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.49756, -86.87883 — https://www.openstreetmap.org/node/14478890901</description>
+</item>
+<item>
+<title>Motorola Solutions camera in Alabama</title>
+<link>/#map=17/33.49667/-86.87801&amp;cam=14478893201</link>
+<guid isPermaLink="false">osm-node-14478893201</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.49667, -86.87801 — https://www.openstreetmap.org/node/14478893201</description>
+</item>
+<item>
+<title>Genetec camera in Alabama</title>
+<link>/#map=17/33.50372/-86.88081&amp;cam=14478898701</link>
+<guid isPermaLink="false">osm-node-14478898701</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.50372, -86.88081 — https://www.openstreetmap.org/node/14478898701</description>
+</item>
+<item>
+<title>Genetec camera in Alabama</title>
+<link>/#map=17/33.49767/-86.87722&amp;cam=14478918201</link>
+<guid isPermaLink="false">osm-node-14478918201</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>33.49767, -86.87722 — https://www.openstreetmap.org/node/14478918201</description>
+</item>
+<item>
+<title>Flock Safety camera in Colorado</title>
+<link>/#map=17/40.45107/-105.07744&amp;cam=14473410102</link>
+<guid isPermaLink="false">osm-node-14473410102</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.45107, -105.07744 — https://www.openstreetmap.org/node/14473410102</description>
+</item>
+<item>
+<title>Flock Safety camera in Colorado</title>
+<link>/#map=17/40.40740/-105.05372&amp;cam=14473411102</link>
+<guid isPermaLink="false">osm-node-14473411102</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.40740, -105.05372 — https://www.openstreetmap.org/node/14473411102</description>
+</item>
+<item>
+<title>Flock Safety camera in Colorado</title>
+<link>/#map=17/40.52357/-105.09619&amp;cam=14473501601</link>
+<guid isPermaLink="false">osm-node-14473501601</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.52357, -105.09619 — https://www.openstreetmap.org/node/14473501601</description>
+</item>
+<item>
+<title>Flock Safety camera in Colorado</title>
+<link>/#map=17/40.56724/-105.09602&amp;cam=14473503401</link>
+<guid isPermaLink="false">osm-node-14473503401</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.56724, -105.09602 — https://www.openstreetmap.org/node/14473503401</description>
+</item>
+<item>
+<title>Motorola Solutions camera in Nebraska</title>
+<link>/#map=17/40.77024/-98.37807&amp;cam=14473595024</link>
+<guid isPermaLink="false">osm-node-14473595024</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.77024, -98.37807 — https://www.openstreetmap.org/node/14473595024</description>
+</item>
+<item>
+<title>Flock Safety camera in Kansas</title>
+<link>/#map=17/39.01483/-95.74392&amp;cam=14473638001</link>
+<guid isPermaLink="false">osm-node-14473638001</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>39.01483, -95.74392 — https://www.openstreetmap.org/node/14473638001</description>
+</item>
+<item>
+<title>Flock Safety camera in Kansas</title>
+<link>/#map=17/39.01465/-95.74390&amp;cam=14473638401</link>
+<guid isPermaLink="false">osm-node-14473638401</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>39.01465, -95.74390 — https://www.openstreetmap.org/node/14473638401</description>
+</item>
+<item>
+<title>Flock Safety camera in Kansas</title>
+<link>/#map=17/39.01470/-95.74363&amp;cam=14473638402</link>
+<guid isPermaLink="false">osm-node-14473638402</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>39.01470, -95.74363 — https://www.openstreetmap.org/node/14473638402</description>
+</item>
+<item>
+<title>Flock Safety camera in Kansas</title>
+<link>/#map=17/39.01488/-95.74371&amp;cam=14473638701</link>
+<guid isPermaLink="false">osm-node-14473638701</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>39.01488, -95.74371 — https://www.openstreetmap.org/node/14473638701</description>
+</item>
+<item>
+<title>Flock Safety camera in Colorado</title>
+<link>/#map=17/39.80544/-104.92916&amp;cam=14473768101</link>
+<guid isPermaLink="false">osm-node-14473768101</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>39.80544, -104.92916 — https://www.openstreetmap.org/node/14473768101</description>
+</item>
+<item>
+<title>Genetec camera in Kansas</title>
+<link>/#map=17/39.00049/-94.63037&amp;cam=14475818502</link>
+<guid isPermaLink="false">osm-node-14475818502</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>39.00049, -94.63037 — https://www.openstreetmap.org/node/14475818502</description>
+</item>
+<item>
+<title>Genetec camera in Kansas</title>
+<link>/#map=17/39.00049/-94.63048&amp;cam=14475821201</link>
+<guid isPermaLink="false">osm-node-14475821201</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>39.00049, -94.63048 — https://www.openstreetmap.org/node/14475821201</description>
+</item>
+<item>
+<title>Motorola Solutions camera in Iowa</title>
+<link>/#map=17/41.60873/-93.64379&amp;cam=14477092701</link>
+<guid isPermaLink="false">osm-node-14477092701</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>41.60873, -93.64379 — https://www.openstreetmap.org/node/14477092701</description>
+</item>
+<item>
+<title>Motorola Solutions camera in Nebraska</title>
+<link>/#map=17/41.03399/-96.36482&amp;cam=14477338702</link>
+<guid isPermaLink="false">osm-node-14477338702</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>41.03399, -96.36482 — https://www.openstreetmap.org/node/14477338702</description>
+</item>
+<item>
+<title>Flock Safety camera in New York</title>
+<link>/#map=17/40.84087/-73.45521&amp;cam=14473269301</link>
+<guid isPermaLink="false">osm-node-14473269301</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.84087, -73.45521 — https://www.openstreetmap.org/node/14473269301</description>
+</item>
+<item>
+<title>Leonardo camera in New York</title>
+<link>/#map=17/40.87578/-73.46874&amp;cam=14473271901</link>
+<guid isPermaLink="false">osm-node-14473271901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.87578, -73.46874 — https://www.openstreetmap.org/node/14473271901</description>
+</item>
+<item>
+<title>Axon Enterprise camera in Maryland</title>
+<link>/#map=17/38.98579/-76.95465&amp;cam=14473302143</link>
+<guid isPermaLink="false">osm-node-14473302143</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>38.98579, -76.95465 — https://www.openstreetmap.org/node/14473302143</description>
+</item>
+<item>
+<title>Axon Enterprise camera in Maryland</title>
+<link>/#map=17/38.98776/-76.95440&amp;cam=14473302144</link>
+<guid isPermaLink="false">osm-node-14473302144</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>38.98776, -76.95440 — https://www.openstreetmap.org/node/14473302144</description>
+</item>
+<item>
+<title>Axon Enterprise camera in Maryland</title>
+<link>/#map=17/38.99196/-76.95045&amp;cam=14473302145</link>
+<guid isPermaLink="false">osm-node-14473302145</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>38.99196, -76.95045 — https://www.openstreetmap.org/node/14473302145</description>
+</item>
+<item>
+<title>Axon Enterprise camera in Maryland</title>
+<link>/#map=17/38.99197/-76.95045&amp;cam=14473302146</link>
+<guid isPermaLink="false">osm-node-14473302146</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>38.99197, -76.95045 — https://www.openstreetmap.org/node/14473302146</description>
+</item>
+<item>
+<title>Axon Enterprise camera in Maryland</title>
+<link>/#map=17/38.99215/-76.95055&amp;cam=14473302147</link>
+<guid isPermaLink="false">osm-node-14473302147</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>38.99215, -76.95055 — https://www.openstreetmap.org/node/14473302147</description>
+</item>
+<item>
+<title>Axon Enterprise camera in Maryland</title>
+<link>/#map=17/38.99532/-76.94511&amp;cam=14473302148</link>
+<guid isPermaLink="false">osm-node-14473302148</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>38.99532, -76.94511 — https://www.openstreetmap.org/node/14473302148</description>
+</item>
+<item>
+<title>Leonardo camera in Pennsylvania</title>
+<link>/#map=17/40.02697/-75.22705&amp;cam=14473332309</link>
+<guid isPermaLink="false">osm-node-14473332309</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.02697, -75.22705 — https://www.openstreetmap.org/node/14473332309</description>
+</item>
+<item>
+<title>Axis Communications camera in Pennsylvania</title>
+<link>/#map=17/40.07810/-75.30202&amp;cam=14473402001</link>
+<guid isPermaLink="false">osm-node-14473402001</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.07810, -75.30202 — https://www.openstreetmap.org/node/14473402001</description>
+</item>
+<item>
+<title>Axis Communications camera in Pennsylvania</title>
+<link>/#map=17/40.07814/-75.30227&amp;cam=14473402002</link>
+<guid isPermaLink="false">osm-node-14473402002</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.07814, -75.30227 — https://www.openstreetmap.org/node/14473402002</description>
+</item>
+<item>
+<title>Axis Communications camera in Pennsylvania</title>
+<link>/#map=17/40.07793/-75.30208&amp;cam=14473402003</link>
+<guid isPermaLink="false">osm-node-14473402003</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.07793, -75.30208 — https://www.openstreetmap.org/node/14473402003</description>
+</item>
+<item>
+<title>Axis Communications camera in Pennsylvania</title>
+<link>/#map=17/40.07799/-75.30230&amp;cam=14473402004</link>
+<guid isPermaLink="false">osm-node-14473402004</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.07799, -75.30230 — https://www.openstreetmap.org/node/14473402004</description>
+</item>
+<item>
+<title>Axis Communications camera in Pennsylvania</title>
+<link>/#map=17/40.07288/-75.30712&amp;cam=14473402005</link>
+<guid isPermaLink="false">osm-node-14473402005</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.07288, -75.30712 — https://www.openstreetmap.org/node/14473402005</description>
+</item>
+<item>
+<title>Axis Communications camera in Pennsylvania</title>
+<link>/#map=17/40.07293/-75.30741&amp;cam=14473402006</link>
+<guid isPermaLink="false">osm-node-14473402006</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.07293, -75.30741 — https://www.openstreetmap.org/node/14473402006</description>
+</item>
+<item>
+<title>Axis Communications camera in Pennsylvania</title>
+<link>/#map=17/40.07267/-75.30752&amp;cam=14473402007</link>
+<guid isPermaLink="false">osm-node-14473402007</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.07267, -75.30752 — https://www.openstreetmap.org/node/14473402007</description>
+</item>
+<item>
+<title>Axis Communications camera in Pennsylvania</title>
+<link>/#map=17/40.07264/-75.30718&amp;cam=14473402008</link>
+<guid isPermaLink="false">osm-node-14473402008</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.07264, -75.30718 — https://www.openstreetmap.org/node/14473402008</description>
+</item>
+<item>
+<title>Axis Communications camera in Pennsylvania</title>
+<link>/#map=17/40.04358/-75.35892&amp;cam=14473402009</link>
+<guid isPermaLink="false">osm-node-14473402009</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.04358, -75.35892 — https://www.openstreetmap.org/node/14473402009</description>
+</item>
+<item>
+<title>Axis Communications camera in Pennsylvania</title>
+<link>/#map=17/40.04362/-75.35913&amp;cam=14473402010</link>
+<guid isPermaLink="false">osm-node-14473402010</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.04362, -75.35913 — https://www.openstreetmap.org/node/14473402010</description>
+</item>
+<item>
+<title>Flock Safety camera in Virginia</title>
+<link>/#map=17/38.62367/-77.28012&amp;cam=14473426801</link>
+<guid isPermaLink="false">osm-node-14473426801</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>38.62367, -77.28012 — https://www.openstreetmap.org/node/14473426801</description>
+</item>
+<item>
+<title>Flock Safety camera in Pennsylvania</title>
+<link>/#map=17/40.60072/-75.49461&amp;cam=14473517603</link>
+<guid isPermaLink="false">osm-node-14473517603</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.60072, -75.49461 — https://www.openstreetmap.org/node/14473517603</description>
+</item>
+<item>
+<title>Flock Safety camera in Pennsylvania</title>
+<link>/#map=17/40.60032/-75.49398&amp;cam=14473524001</link>
+<guid isPermaLink="false">osm-node-14473524001</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.60032, -75.49398 — https://www.openstreetmap.org/node/14473524001</description>
+</item>
+<item>
+<title>Flock Safety camera in Pennsylvania</title>
+<link>/#map=17/40.60617/-75.50151&amp;cam=14473558101</link>
+<guid isPermaLink="false">osm-node-14473558101</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.60617, -75.50151 — https://www.openstreetmap.org/node/14473558101</description>
+</item>
+<item>
+<title>Flock Safety camera in New York</title>
+<link>/#map=17/40.85569/-73.72111&amp;cam=14473652901</link>
+<guid isPermaLink="false">osm-node-14473652901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.85569, -73.72111 — https://www.openstreetmap.org/node/14473652901</description>
+</item>
+<item>
+<title>Motorola Solutions camera in Michigan (Simon Property Group)</title>
+<link>/#map=17/42.19638/-83.68585&amp;cam=14473678501</link>
+<guid isPermaLink="false">osm-node-14473678501</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>42.19638, -83.68585 — https://www.openstreetmap.org/node/14473678501</description>
+</item>
+<item>
+<title>Flock Safety camera in New York</title>
+<link>/#map=17/40.82560/-73.85969&amp;cam=14473712701</link>
+<guid isPermaLink="false">osm-node-14473712701</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.82560, -73.85969 — https://www.openstreetmap.org/node/14473712701</description>
+</item>
+<item>
+<title>Flock Safety camera in New York</title>
+<link>/#map=17/40.85266/-73.82620&amp;cam=14473715101</link>
+<guid isPermaLink="false">osm-node-14473715101</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.85266, -73.82620 — https://www.openstreetmap.org/node/14473715101</description>
+</item>
+<item>
+<title>PlateSmart/CyclopsTchnlgs camera in Pennsylvania</title>
+<link>/#map=17/40.13648/-79.90122&amp;cam=14474873301</link>
+<guid isPermaLink="false">osm-node-14474873301</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.13648, -79.90122 — https://www.openstreetmap.org/node/14474873301</description>
+</item>
+<item>
+<title>PlateSmart/CyclopsTchnlgs camera in Pennsylvania</title>
+<link>/#map=17/40.15312/-79.90916&amp;cam=14474938601</link>
+<guid isPermaLink="false">osm-node-14474938601</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.15312, -79.90916 — https://www.openstreetmap.org/node/14474938601</description>
+</item>
+<item>
+<title>Rekor camera in Pennsylvania</title>
+<link>/#map=17/40.15314/-79.90898&amp;cam=14474938901</link>
+<guid isPermaLink="false">osm-node-14474938901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.15314, -79.90898 — https://www.openstreetmap.org/node/14474938901</description>
+</item>
+<item>
+<title>PlateSmart/CyclopsTchnlgs camera in Pennsylvania</title>
+<link>/#map=17/40.31324/-79.93859&amp;cam=14475034801</link>
+<guid isPermaLink="false">osm-node-14475034801</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.31324, -79.93859 — https://www.openstreetmap.org/node/14475034801</description>
+</item>
+<item>
+<title>PlateSmart/CyclopsTchnlgs camera in Pennsylvania</title>
+<link>/#map=17/40.31316/-79.93881&amp;cam=14475035001</link>
+<guid isPermaLink="false">osm-node-14475035001</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.31316, -79.93881 — https://www.openstreetmap.org/node/14475035001</description>
+</item>
+<item>
+<title>PlateSmart/CyclopsTchnlgs camera in Pennsylvania</title>
+<link>/#map=17/40.31345/-79.93875&amp;cam=14475035101</link>
+<guid isPermaLink="false">osm-node-14475035101</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.31345, -79.93875 — https://www.openstreetmap.org/node/14475035101</description>
+</item>
+<item>
+<title>Axis Communications camera in Pennsylvania</title>
+<link>/#map=17/40.33531/-79.94725&amp;cam=14475036108</link>
+<guid isPermaLink="false">osm-node-14475036108</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.33531, -79.94725 — https://www.openstreetmap.org/node/14475036108</description>
+</item>
+<item>
+<title>PlateSmart/CyclopsTchnlgs camera in Pennsylvania</title>
+<link>/#map=17/40.34049/-79.96489&amp;cam=14475050901</link>
+<guid isPermaLink="false">osm-node-14475050901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.34049, -79.96489 — https://www.openstreetmap.org/node/14475050901</description>
+</item>
+<item>
+<title>PlateSmart/CyclopsTchnlgs camera in Pennsylvania</title>
+<link>/#map=17/40.37358/-80.04872&amp;cam=14475135301</link>
+<guid isPermaLink="false">osm-node-14475135301</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.37358, -80.04872 — https://www.openstreetmap.org/node/14475135301</description>
+</item>
+<item>
+<title>Flock Safety camera in Illinois</title>
+<link>/#map=17/41.58624/-87.65607&amp;cam=14475893501</link>
+<guid isPermaLink="false">osm-node-14475893501</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>41.58624, -87.65607 — https://www.openstreetmap.org/node/14475893501</description>
+</item>
+<item>
+<title>Flock Safety camera in New Jersey</title>
+<link>/#map=17/40.50015/-74.37032&amp;cam=14476187901</link>
+<guid isPermaLink="false">osm-node-14476187901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>40.50015, -74.37032 — https://www.openstreetmap.org/node/14476187901</description>
+</item>
+<item>
+<title>Genetec camera in Illinois</title>
+<link>/#map=17/41.95408/-87.69589&amp;cam=14476773601</link>
+<guid isPermaLink="false">osm-node-14476773601</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>41.95408, -87.69589 — https://www.openstreetmap.org/node/14476773601</description>
+</item>
+<item>
+<title>Genetec camera in Illinois</title>
+<link>/#map=17/41.95394/-87.69584&amp;cam=14476773801</link>
+<guid isPermaLink="false">osm-node-14476773801</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>41.95394, -87.69584 — https://www.openstreetmap.org/node/14476773801</description>
+</item>
+<item>
+<title>Flock Safety camera in Delaware</title>
+<link>/#map=17/39.17303/-75.53004&amp;cam=14477085801</link>
+<guid isPermaLink="false">osm-node-14477085801</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>39.17303, -75.53004 — https://www.openstreetmap.org/node/14477085801</description>
+</item>
+<item>
+<title>Genetec camera in Illinois</title>
+<link>/#map=17/41.95389/-87.69177&amp;cam=14477277901</link>
+<guid isPermaLink="false">osm-node-14477277901</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>41.95389, -87.69177 — https://www.openstreetmap.org/node/14477277901</description>
+</item>
+<item>
+<title>Leonardo camera in Maryland</title>
+<link>/#map=17/39.24846/-76.67115&amp;cam=14477311477</link>
+<guid isPermaLink="false">osm-node-14477311477</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>39.24846, -76.67115 — https://www.openstreetmap.org/node/14477311477</description>
+</item>
+<item>
+<title>Flock Safety camera in Washington</title>
+<link>/#map=17/46.59636/-120.45248&amp;cam=14473539802</link>
+<guid isPermaLink="false">osm-node-14473539802</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>46.59636, -120.45248 — https://www.openstreetmap.org/node/14473539802</description>
+</item>
+<item>
+<title>Flock Safety camera in Washington</title>
+<link>/#map=17/46.57774/-120.45114&amp;cam=14473547702</link>
+<guid isPermaLink="false">osm-node-14473547702</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>46.57774, -120.45114 — https://www.openstreetmap.org/node/14473547702</description>
+</item>
+<item>
+<title>Flock Safety camera in Washington</title>
+<link>/#map=17/47.51231/-122.29758&amp;cam=14475721101</link>
+<guid isPermaLink="false">osm-node-14475721101</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>47.51231, -122.29758 — https://www.openstreetmap.org/node/14475721101</description>
+</item>
+<item>
+<title>Flock Safety camera in Washington</title>
+<link>/#map=17/47.51231/-122.29758&amp;cam=14475721601</link>
+<guid isPermaLink="false">osm-node-14475721601</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>47.51231, -122.29758 — https://www.openstreetmap.org/node/14475721601</description>
+</item>
+<item>
+<title>Flock Safety camera in Washington</title>
+<link>/#map=17/47.52434/-122.30222&amp;cam=14477136501</link>
+<guid isPermaLink="false">osm-node-14477136501</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>47.52434, -122.30222 — https://www.openstreetmap.org/node/14477136501</description>
+</item>
+<item>
+<title>Flock Safety camera in Washington</title>
+<link>/#map=17/47.52423/-122.30230&amp;cam=14477136801</link>
+<guid isPermaLink="false">osm-node-14477136801</guid>
+<pubDate>Thu, 10 Dec 2026 23:11:16 GMT</pubDate>
+<description>47.52423, -122.30230 — https://www.openstreetmap.org/node/14477136801</description>
+</item>
 <item>
 <title>Flock Safety camera</title>
 <link>/#map=17/21.30599/-157.85440&amp;cam=10151487350</link>
@@ -178,1230 +1403,5 @@
 <guid isPermaLink="false">osm-node-13379919903</guid>
 <pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
 <description>20.81422, -156.46821 — https://www.openstreetmap.org/node/13379919903</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/20.88733/-156.42512&amp;cam=13380019101</link>
-<guid isPermaLink="false">osm-node-13380019101</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.88733, -156.42512 — https://www.openstreetmap.org/node/13380019101</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/20.69510/-156.43180&amp;cam=13380033601</link>
-<guid isPermaLink="false">osm-node-13380033601</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.69510, -156.43180 — https://www.openstreetmap.org/node/13380033601</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/20.69508/-156.43193&amp;cam=13380034901</link>
-<guid isPermaLink="false">osm-node-13380034901</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.69508, -156.43193 — https://www.openstreetmap.org/node/13380034901</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/20.81140/-156.50682&amp;cam=13382249401</link>
-<guid isPermaLink="false">osm-node-13382249401</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.81140, -156.50682 — https://www.openstreetmap.org/node/13382249401</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/20.84331/-156.64862&amp;cam=13382556601</link>
-<guid isPermaLink="false">osm-node-13382556601</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.84331, -156.64862 — https://www.openstreetmap.org/node/13382556601</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/20.84331/-156.64862&amp;cam=13382569201</link>
-<guid isPermaLink="false">osm-node-13382569201</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.84331, -156.64862 — https://www.openstreetmap.org/node/13382569201</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/20.81669/-156.50620&amp;cam=13382573301</link>
-<guid isPermaLink="false">osm-node-13382573301</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.81669, -156.50620 — https://www.openstreetmap.org/node/13382573301</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/20.81725/-156.50686&amp;cam=13382573302</link>
-<guid isPermaLink="false">osm-node-13382573302</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.81725, -156.50686 — https://www.openstreetmap.org/node/13382573302</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/20.82052/-156.32833&amp;cam=13387299001</link>
-<guid isPermaLink="false">osm-node-13387299001</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.82052, -156.32833 — https://www.openstreetmap.org/node/13387299001</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/20.82561/-156.33009&amp;cam=13387300601</link>
-<guid isPermaLink="false">osm-node-13387300601</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.82561, -156.33009 — https://www.openstreetmap.org/node/13387300601</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/20.72801/-156.44206&amp;cam=13411514101</link>
-<guid isPermaLink="false">osm-node-13411514101</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.72801, -156.44206 — https://www.openstreetmap.org/node/13411514101</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/20.72777/-156.44216&amp;cam=13411514301</link>
-<guid isPermaLink="false">osm-node-13411514301</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.72777, -156.44216 — https://www.openstreetmap.org/node/13411514301</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/20.87884/-156.67532&amp;cam=13454388401</link>
-<guid isPermaLink="false">osm-node-13454388401</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.87884, -156.67532 — https://www.openstreetmap.org/node/13454388401</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/20.87500/-156.45440&amp;cam=13502751801</link>
-<guid isPermaLink="false">osm-node-13502751801</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.87500, -156.45440 — https://www.openstreetmap.org/node/13502751801</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/20.87549/-156.45446&amp;cam=13502753701</link>
-<guid isPermaLink="false">osm-node-13502753701</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.87549, -156.45446 — https://www.openstreetmap.org/node/13502753701</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/20.79610/-156.51046&amp;cam=13550900201</link>
-<guid isPermaLink="false">osm-node-13550900201</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.79610, -156.51046 — https://www.openstreetmap.org/node/13550900201</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/20.91671/-156.69009&amp;cam=13550937301</link>
-<guid isPermaLink="false">osm-node-13550937301</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.91671, -156.69009 — https://www.openstreetmap.org/node/13550937301</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/21.29751/-157.83700&amp;cam=13550940601</link>
-<guid isPermaLink="false">osm-node-13550940601</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.29751, -157.83700 — https://www.openstreetmap.org/node/13550940601</description>
-</item>
-<item>
-<title>Motorola Solutions camera</title>
-<link>/#map=17/21.30301/-157.85359&amp;cam=13551002101</link>
-<guid isPermaLink="false">osm-node-13551002101</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.30301, -157.85359 — https://www.openstreetmap.org/node/13551002101</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/21.30434/-157.85096&amp;cam=13563369801</link>
-<guid isPermaLink="false">osm-node-13563369801</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.30434, -157.85096 — https://www.openstreetmap.org/node/13563369801</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/21.36756/-157.93564&amp;cam=13565619801</link>
-<guid isPermaLink="false">osm-node-13565619801</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.36756, -157.93564 — https://www.openstreetmap.org/node/13565619801</description>
-</item>
-<item>
-<title>Genetec camera (BYUH Security)</title>
-<link>/#map=17/21.64384/-157.92282&amp;cam=13588553520</link>
-<guid isPermaLink="false">osm-node-13588553520</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.64384, -157.92282 — https://www.openstreetmap.org/node/13588553520</description>
-</item>
-<item>
-<title>Genetec camera (BYUH Security)</title>
-<link>/#map=17/21.64448/-157.92623&amp;cam=13605019801</link>
-<guid isPermaLink="false">osm-node-13605019801</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.64448, -157.92623 — https://www.openstreetmap.org/node/13605019801</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/19.71873/-155.08068&amp;cam=13733318041</link>
-<guid isPermaLink="false">osm-node-13733318041</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>19.71873, -155.08068 — https://www.openstreetmap.org/node/13733318041</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/19.70028/-155.06009&amp;cam=13733341325</link>
-<guid isPermaLink="false">osm-node-13733341325</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>19.70028, -155.06009 — https://www.openstreetmap.org/node/13733341325</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii (Lowe&#39;s)</title>
-<link>/#map=17/19.64638/-155.98736&amp;cam=13767990302</link>
-<guid isPermaLink="false">osm-node-13767990302</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>19.64638, -155.98736 — https://www.openstreetmap.org/node/13767990302</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/21.31158/-158.01757&amp;cam=13946248501</link>
-<guid isPermaLink="false">osm-node-13946248501</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.31158, -158.01757 — https://www.openstreetmap.org/node/13946248501</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/21.31613/-158.01332&amp;cam=13951896401</link>
-<guid isPermaLink="false">osm-node-13951896401</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.31613, -158.01332 — https://www.openstreetmap.org/node/13951896401</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/21.38434/-157.94529&amp;cam=14021369201</link>
-<guid isPermaLink="false">osm-node-14021369201</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.38434, -157.94529 — https://www.openstreetmap.org/node/14021369201</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/21.38464/-157.94477&amp;cam=14021369501</link>
-<guid isPermaLink="false">osm-node-14021369501</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.38464, -157.94477 — https://www.openstreetmap.org/node/14021369501</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/19.64187/-155.98497&amp;cam=14040735701</link>
-<guid isPermaLink="false">osm-node-14040735701</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>19.64187, -155.98497 — https://www.openstreetmap.org/node/14040735701</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/21.28248/-157.67745&amp;cam=14050897402</link>
-<guid isPermaLink="false">osm-node-14050897402</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.28248, -157.67745 — https://www.openstreetmap.org/node/14050897402</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/21.30902/-157.65732&amp;cam=14050901801</link>
-<guid isPermaLink="false">osm-node-14050901801</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.30902, -157.65732 — https://www.openstreetmap.org/node/14050901801</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/21.30701/-158.02185&amp;cam=14057064202</link>
-<guid isPermaLink="false">osm-node-14057064202</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.30701, -158.02185 — https://www.openstreetmap.org/node/14057064202</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/19.50461/-154.95332&amp;cam=14067065101</link>
-<guid isPermaLink="false">osm-node-14067065101</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>19.50461, -154.95332 — https://www.openstreetmap.org/node/14067065101</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/19.63875/-155.04334&amp;cam=14067065103</link>
-<guid isPermaLink="false">osm-node-14067065103</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>19.63875, -155.04334 — https://www.openstreetmap.org/node/14067065103</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/21.28794/-157.83337&amp;cam=14067437442</link>
-<guid isPermaLink="false">osm-node-14067437442</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.28794, -157.83337 — https://www.openstreetmap.org/node/14067437442</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/21.28816/-157.83354&amp;cam=14067457247</link>
-<guid isPermaLink="false">osm-node-14067457247</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.28816, -157.83354 — https://www.openstreetmap.org/node/14067457247</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/21.28793/-157.83332&amp;cam=14073728001</link>
-<guid isPermaLink="false">osm-node-14073728001</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.28793, -157.83332 — https://www.openstreetmap.org/node/14073728001</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/21.28818/-157.83349&amp;cam=14073729101</link>
-<guid isPermaLink="false">osm-node-14073729101</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.28818, -157.83349 — https://www.openstreetmap.org/node/14073729101</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/21.27648/-157.68595&amp;cam=14080977902</link>
-<guid isPermaLink="false">osm-node-14080977902</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.27648, -157.68595 — https://www.openstreetmap.org/node/14080977902</description>
-</item>
-<item>
-<title>Genetec camera</title>
-<link>/#map=17/21.32156/-157.85999&amp;cam=14088732103</link>
-<guid isPermaLink="false">osm-node-14088732103</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.32156, -157.85999 — https://www.openstreetmap.org/node/14088732103</description>
-</item>
-<item>
-<title>Genetec camera</title>
-<link>/#map=17/21.33675/-157.86939&amp;cam=14088735901</link>
-<guid isPermaLink="false">osm-node-14088735901</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.33675, -157.86939 — https://www.openstreetmap.org/node/14088735901</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/21.38429/-157.94627&amp;cam=14091473101</link>
-<guid isPermaLink="false">osm-node-14091473101</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.38429, -157.94627 — https://www.openstreetmap.org/node/14091473101</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/19.62283/-155.97192&amp;cam=14093585901</link>
-<guid isPermaLink="false">osm-node-14093585901</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>19.62283, -155.97192 — https://www.openstreetmap.org/node/14093585901</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Hawaii</title>
-<link>/#map=17/19.49143/-154.94079&amp;cam=14095670401</link>
-<guid isPermaLink="false">osm-node-14095670401</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>19.49143, -154.94079 — https://www.openstreetmap.org/node/14095670401</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/20.88777/-156.68225&amp;cam=14106104101</link>
-<guid isPermaLink="false">osm-node-14106104101</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.88777, -156.68225 — https://www.openstreetmap.org/node/14106104101</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/20.89389/-156.68274&amp;cam=14106578901</link>
-<guid isPermaLink="false">osm-node-14106578901</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.89389, -156.68274 — https://www.openstreetmap.org/node/14106578901</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/20.89523/-156.68293&amp;cam=14106579101</link>
-<guid isPermaLink="false">osm-node-14106579101</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.89523, -156.68293 — https://www.openstreetmap.org/node/14106579101</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/20.88073/-156.68412&amp;cam=14117054102</link>
-<guid isPermaLink="false">osm-node-14117054102</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.88073, -156.68412 — https://www.openstreetmap.org/node/14117054102</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/21.37811/-157.72904&amp;cam=14118121801</link>
-<guid isPermaLink="false">osm-node-14118121801</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.37811, -157.72904 — https://www.openstreetmap.org/node/14118121801</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/19.64072/-155.99272&amp;cam=14131799503</link>
-<guid isPermaLink="false">osm-node-14131799503</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>19.64072, -155.99272 — https://www.openstreetmap.org/node/14131799503</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/21.31242/-157.85749&amp;cam=14136465201</link>
-<guid isPermaLink="false">osm-node-14136465201</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.31242, -157.85749 — https://www.openstreetmap.org/node/14136465201</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/20.87068/-156.67597&amp;cam=14152472101</link>
-<guid isPermaLink="false">osm-node-14152472101</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.87068, -156.67597 — https://www.openstreetmap.org/node/14152472101</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/20.87068/-156.67591&amp;cam=14152472501</link>
-<guid isPermaLink="false">osm-node-14152472501</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.87068, -156.67591 — https://www.openstreetmap.org/node/14152472501</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/20.86857/-156.67486&amp;cam=14152479301</link>
-<guid isPermaLink="false">osm-node-14152479301</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.86857, -156.67486 — https://www.openstreetmap.org/node/14152479301</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/20.86839/-156.67467&amp;cam=14152479302</link>
-<guid isPermaLink="false">osm-node-14152479302</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.86839, -156.67467 — https://www.openstreetmap.org/node/14152479302</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/20.86302/-156.67109&amp;cam=14152482601</link>
-<guid isPermaLink="false">osm-node-14152482601</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.86302, -156.67109 — https://www.openstreetmap.org/node/14152482601</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/20.86127/-156.66879&amp;cam=14152485402</link>
-<guid isPermaLink="false">osm-node-14152485402</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.86127, -156.66879 — https://www.openstreetmap.org/node/14152485402</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/20.87473/-156.67669&amp;cam=14152492201</link>
-<guid isPermaLink="false">osm-node-14152492201</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.87473, -156.67669 — https://www.openstreetmap.org/node/14152492201</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/21.33930/-158.10045&amp;cam=14181641001</link>
-<guid isPermaLink="false">osm-node-14181641001</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.33930, -158.10045 — https://www.openstreetmap.org/node/14181641001</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/21.34204/-158.12362&amp;cam=14183544802</link>
-<guid isPermaLink="false">osm-node-14183544802</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.34204, -158.12362 — https://www.openstreetmap.org/node/14183544802</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/21.32745/-158.12120&amp;cam=14183722701</link>
-<guid isPermaLink="false">osm-node-14183722701</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.32745, -158.12120 — https://www.openstreetmap.org/node/14183722701</description>
-</item>
-<item>
-<title>Flock Safety camera in Hawaii</title>
-<link>/#map=17/19.64511/-155.98736&amp;cam=14212702701</link>
-<guid isPermaLink="false">osm-node-14212702701</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>19.64511, -155.98736 — https://www.openstreetmap.org/node/14212702701</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Hawaii</title>
-<link>/#map=17/21.32832/-158.09016&amp;cam=14220680001</link>
-<guid isPermaLink="false">osm-node-14220680001</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.32832, -158.09016 — https://www.openstreetmap.org/node/14220680001</description>
-</item>
-<item>
-<title>Leonardo camera in Hawaii</title>
-<link>/#map=17/21.32268/-158.07634&amp;cam=14220877201</link>
-<guid isPermaLink="false">osm-node-14220877201</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.32268, -158.07634 — https://www.openstreetmap.org/node/14220877201</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/21.34688/-157.86757&amp;cam=14257367601</link>
-<guid isPermaLink="false">osm-node-14257367601</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.34688, -157.86757 — https://www.openstreetmap.org/node/14257367601</description>
-</item>
-<item>
-<title>ALPR camera in Hawaii</title>
-<link>/#map=17/20.69697/-156.43903&amp;cam=14288415540</link>
-<guid isPermaLink="false">osm-node-14288415540</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.69697, -156.43903 — https://www.openstreetmap.org/node/14288415540</description>
-</item>
-<item>
-<title>Motorola Solutions camera</title>
-<link>/#map=17/21.29423/-157.83049&amp;cam=14308652401</link>
-<guid isPermaLink="false">osm-node-14308652401</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.29423, -157.83049 — https://www.openstreetmap.org/node/14308652401</description>
-</item>
-<item>
-<title>ALPR camera in Hawaii</title>
-<link>/#map=17/21.96449/-159.42956&amp;cam=14311786329</link>
-<guid isPermaLink="false">osm-node-14311786329</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.96449, -159.42956 — https://www.openstreetmap.org/node/14311786329</description>
-</item>
-<item>
-<title>ALPR camera in Hawaii</title>
-<link>/#map=17/21.96439/-159.42950&amp;cam=14311786330</link>
-<guid isPermaLink="false">osm-node-14311786330</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.96439, -159.42950 — https://www.openstreetmap.org/node/14311786330</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Hawaii</title>
-<link>/#map=17/21.97159/-159.36389&amp;cam=14314986567</link>
-<guid isPermaLink="false">osm-node-14314986567</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.97159, -159.36389 — https://www.openstreetmap.org/node/14314986567</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Hawaii</title>
-<link>/#map=17/21.97293/-159.36541&amp;cam=14314990838</link>
-<guid isPermaLink="false">osm-node-14314990838</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.97293, -159.36541 — https://www.openstreetmap.org/node/14314990838</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Hawaii</title>
-<link>/#map=17/21.92550/-159.53120&amp;cam=14314992653</link>
-<guid isPermaLink="false">osm-node-14314992653</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.92550, -159.53120 — https://www.openstreetmap.org/node/14314992653</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Hawaii</title>
-<link>/#map=17/21.92562/-159.53121&amp;cam=14314993640</link>
-<guid isPermaLink="false">osm-node-14314993640</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.92562, -159.53121 — https://www.openstreetmap.org/node/14314993640</description>
-</item>
-<item>
-<title>ALPR camera in Hawaii</title>
-<link>/#map=17/20.78506/-156.46473&amp;cam=14321917082</link>
-<guid isPermaLink="false">osm-node-14321917082</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.78506, -156.46473 — https://www.openstreetmap.org/node/14321917082</description>
-</item>
-<item>
-<title>ALPR camera in Hawaii</title>
-<link>/#map=17/20.74894/-156.44504&amp;cam=14321928945</link>
-<guid isPermaLink="false">osm-node-14321928945</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.74894, -156.44504 — https://www.openstreetmap.org/node/14321928945</description>
-</item>
-<item>
-<title>ALPR camera in Hawaii</title>
-<link>/#map=17/20.78479/-156.46422&amp;cam=14321941450</link>
-<guid isPermaLink="false">osm-node-14321941450</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>20.78479, -156.46422 — https://www.openstreetmap.org/node/14321941450</description>
-</item>
-<item>
-<title>ALPR camera in Hawaii</title>
-<link>/#map=17/21.95148/-159.66037&amp;cam=14323884703</link>
-<guid isPermaLink="false">osm-node-14323884703</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.95148, -159.66037 — https://www.openstreetmap.org/node/14323884703</description>
-</item>
-<item>
-<title>ALPR camera in Hawaii</title>
-<link>/#map=17/21.95138/-159.66043&amp;cam=14323884704</link>
-<guid isPermaLink="false">osm-node-14323884704</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.95138, -159.66043 — https://www.openstreetmap.org/node/14323884704</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Hawaii</title>
-<link>/#map=17/22.01104/-159.34531&amp;cam=14414981601</link>
-<guid isPermaLink="false">osm-node-14414981601</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>22.01104, -159.34531 — https://www.openstreetmap.org/node/14414981601</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Hawaii</title>
-<link>/#map=17/22.01109/-159.34509&amp;cam=14414982301</link>
-<guid isPermaLink="false">osm-node-14414982301</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>22.01109, -159.34509 — https://www.openstreetmap.org/node/14414982301</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Hawaii</title>
-<link>/#map=17/22.21236/-159.47846&amp;cam=14427329401</link>
-<guid isPermaLink="false">osm-node-14427329401</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>22.21236, -159.47846 — https://www.openstreetmap.org/node/14427329401</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Hawaii</title>
-<link>/#map=17/22.21066/-159.47622&amp;cam=14427341701</link>
-<guid isPermaLink="false">osm-node-14427341701</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>22.21066, -159.47622 — https://www.openstreetmap.org/node/14427341701</description>
-</item>
-<item>
-<title>Flock Safety camera</title>
-<link>/#map=17/21.39141/-157.74077&amp;cam=14459727801</link>
-<guid isPermaLink="false">osm-node-14459727801</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>21.39141, -157.74077 — https://www.openstreetmap.org/node/14459727801</description>
-</item>
-<item>
-<title>Flock Safety camera in Texas</title>
-<link>/#map=17/29.40803/-94.92519&amp;cam=14467092901</link>
-<guid isPermaLink="false">osm-node-14467092901</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>29.40803, -94.92519 — https://www.openstreetmap.org/node/14467092901</description>
-</item>
-<item>
-<title>Flock Safety camera in Texas</title>
-<link>/#map=17/29.40805/-94.92519&amp;cam=14467117401</link>
-<guid isPermaLink="false">osm-node-14467117401</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>29.40805, -94.92519 — https://www.openstreetmap.org/node/14467117401</description>
-</item>
-<item>
-<title>Flock Safety camera in Texas</title>
-<link>/#map=17/29.40805/-94.92519&amp;cam=14467122601</link>
-<guid isPermaLink="false">osm-node-14467122601</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>29.40805, -94.92519 — https://www.openstreetmap.org/node/14467122601</description>
-</item>
-<item>
-<title>Flock Safety camera in Texas</title>
-<link>/#map=17/29.40805/-94.92519&amp;cam=14467122602</link>
-<guid isPermaLink="false">osm-node-14467122602</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>29.40805, -94.92519 — https://www.openstreetmap.org/node/14467122602</description>
-</item>
-<item>
-<title>Flock Safety camera in Louisiana</title>
-<link>/#map=17/30.42332/-92.16036&amp;cam=14471167402</link>
-<guid isPermaLink="false">osm-node-14471167402</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>30.42332, -92.16036 — https://www.openstreetmap.org/node/14471167402</description>
-</item>
-<item>
-<title>Flock Safety camera in Texas</title>
-<link>/#map=17/28.80786/-97.86536&amp;cam=14472379401</link>
-<guid isPermaLink="false">osm-node-14472379401</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>28.80786, -97.86536 — https://www.openstreetmap.org/node/14472379401</description>
-</item>
-<item>
-<title>Flock Safety camera in Georgia</title>
-<link>/#map=17/31.98007/-81.22727&amp;cam=14466073203</link>
-<guid isPermaLink="false">osm-node-14466073203</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>31.98007, -81.22727 — https://www.openstreetmap.org/node/14466073203</description>
-</item>
-<item>
-<title>Leonardo camera in Florida</title>
-<link>/#map=17/30.55888/-84.35875&amp;cam=14472279201</link>
-<guid isPermaLink="false">osm-node-14472279201</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>30.55888, -84.35875 — https://www.openstreetmap.org/node/14472279201</description>
-</item>
-<item>
-<title>Flock Safety camera in California</title>
-<link>/#map=17/34.24835/-118.53620&amp;cam=14465950301</link>
-<guid isPermaLink="false">osm-node-14465950301</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>34.24835, -118.53620 — https://www.openstreetmap.org/node/14465950301</description>
-</item>
-<item>
-<title>Flock Safety camera in California</title>
-<link>/#map=17/34.07271/-118.45971&amp;cam=14466015601</link>
-<guid isPermaLink="false">osm-node-14466015601</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>34.07271, -118.45971 — https://www.openstreetmap.org/node/14466015601</description>
-</item>
-<item>
-<title>Flock Safety camera in California</title>
-<link>/#map=17/34.18536/-118.53615&amp;cam=14466072906</link>
-<guid isPermaLink="false">osm-node-14466072906</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>34.18536, -118.53615 — https://www.openstreetmap.org/node/14466072906</description>
-</item>
-<item>
-<title>Flock Safety camera in California</title>
-<link>/#map=17/34.05534/-118.10371&amp;cam=14466661601</link>
-<guid isPermaLink="false">osm-node-14466661601</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>34.05534, -118.10371 — https://www.openstreetmap.org/node/14466661601</description>
-</item>
-<item>
-<title>Flock Safety camera in California</title>
-<link>/#map=17/34.19261/-118.34792&amp;cam=14466661602</link>
-<guid isPermaLink="false">osm-node-14466661602</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>34.19261, -118.34792 — https://www.openstreetmap.org/node/14466661602</description>
-</item>
-<item>
-<title>Flock Safety camera in California</title>
-<link>/#map=17/34.19273/-118.34864&amp;cam=14466667001</link>
-<guid isPermaLink="false">osm-node-14466667001</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>34.19273, -118.34864 — https://www.openstreetmap.org/node/14466667001</description>
-</item>
-<item>
-<title>Flock Safety camera in California</title>
-<link>/#map=17/34.19366/-118.34834&amp;cam=14466667301</link>
-<guid isPermaLink="false">osm-node-14466667301</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>34.19366, -118.34834 — https://www.openstreetmap.org/node/14466667301</description>
-</item>
-<item>
-<title>ALPR camera in California</title>
-<link>/#map=17/37.82890/-122.28931&amp;cam=14467859662</link>
-<guid isPermaLink="false">osm-node-14467859662</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>37.82890, -122.28931 — https://www.openstreetmap.org/node/14467859662</description>
-</item>
-<item>
-<title>ALPR camera in California</title>
-<link>/#map=17/37.82840/-122.28913&amp;cam=14467859663</link>
-<guid isPermaLink="false">osm-node-14467859663</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>37.82840, -122.28913 — https://www.openstreetmap.org/node/14467859663</description>
-</item>
-<item>
-<title>Flock Safety camera in California</title>
-<link>/#map=17/37.38101/-121.86575&amp;cam=14467898301</link>
-<guid isPermaLink="false">osm-node-14467898301</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>37.38101, -121.86575 — https://www.openstreetmap.org/node/14467898301</description>
-</item>
-<item>
-<title>Flock Safety camera in California</title>
-<link>/#map=17/37.38091/-121.86286&amp;cam=14467904201</link>
-<guid isPermaLink="false">osm-node-14467904201</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>37.38091, -121.86286 — https://www.openstreetmap.org/node/14467904201</description>
-</item>
-<item>
-<title>Axon Enterprise camera in California</title>
-<link>/#map=17/37.70111/-122.48403&amp;cam=14468117739</link>
-<guid isPermaLink="false">osm-node-14468117739</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>37.70111, -122.48403 — https://www.openstreetmap.org/node/14468117739</description>
-</item>
-<item>
-<title>Axis Communications camera in California</title>
-<link>/#map=17/37.70096/-122.48398&amp;cam=14468117740</link>
-<guid isPermaLink="false">osm-node-14468117740</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>37.70096, -122.48398 — https://www.openstreetmap.org/node/14468117740</description>
-</item>
-<item>
-<title>Axis Communications camera in California</title>
-<link>/#map=17/37.70085/-122.48393&amp;cam=14468117741</link>
-<guid isPermaLink="false">osm-node-14468117741</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>37.70085, -122.48393 — https://www.openstreetmap.org/node/14468117741</description>
-</item>
-<item>
-<title>Axis Communications camera in California</title>
-<link>/#map=17/37.70069/-122.48363&amp;cam=14468117742</link>
-<guid isPermaLink="false">osm-node-14468117742</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>37.70069, -122.48363 — https://www.openstreetmap.org/node/14468117742</description>
-</item>
-<item>
-<title>Axis Communications camera in California</title>
-<link>/#map=17/37.70075/-122.48348&amp;cam=14468117743</link>
-<guid isPermaLink="false">osm-node-14468117743</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>37.70075, -122.48348 — https://www.openstreetmap.org/node/14468117743</description>
-</item>
-<item>
-<title>Axis Communications camera in California</title>
-<link>/#map=17/37.70080/-122.48331&amp;cam=14468117744</link>
-<guid isPermaLink="false">osm-node-14468117744</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>37.70080, -122.48331 — https://www.openstreetmap.org/node/14468117744</description>
-</item>
-<item>
-<title>Flock Safety camera in California</title>
-<link>/#map=17/37.37564/-121.85934&amp;cam=14468279401</link>
-<guid isPermaLink="false">osm-node-14468279401</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>37.37564, -121.85934 — https://www.openstreetmap.org/node/14468279401</description>
-</item>
-<item>
-<title>Flock Safety camera in California</title>
-<link>/#map=17/37.37566/-121.85930&amp;cam=14468279601</link>
-<guid isPermaLink="false">osm-node-14468279601</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>37.37566, -121.85930 — https://www.openstreetmap.org/node/14468279601</description>
-</item>
-<item>
-<title>Flock Safety camera in California</title>
-<link>/#map=17/37.33150/-121.76760&amp;cam=14468404201</link>
-<guid isPermaLink="false">osm-node-14468404201</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>37.33150, -121.76760 — https://www.openstreetmap.org/node/14468404201</description>
-</item>
-<item>
-<title>Motorola Solutions camera in California</title>
-<link>/#map=17/34.25812/-118.44977&amp;cam=14469185401</link>
-<guid isPermaLink="false">osm-node-14469185401</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>34.25812, -118.44977 — https://www.openstreetmap.org/node/14469185401</description>
-</item>
-<item>
-<title>Flock Safety camera in Nevada</title>
-<link>/#map=17/36.02174/-115.09815&amp;cam=14470305201</link>
-<guid isPermaLink="false">osm-node-14470305201</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>36.02174, -115.09815 — https://www.openstreetmap.org/node/14470305201</description>
-</item>
-<item>
-<title>Flock Safety camera in California</title>
-<link>/#map=17/33.71614/-117.77648&amp;cam=14473005704</link>
-<guid isPermaLink="false">osm-node-14473005704</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>33.71614, -117.77648 — https://www.openstreetmap.org/node/14473005704</description>
-</item>
-<item>
-<title>Flock Safety camera in Texas (TJC PD &amp; Tyler PD)</title>
-<link>/#map=17/32.33284/-95.28544&amp;cam=14466648189</link>
-<guid isPermaLink="false">osm-node-14466648189</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>32.33284, -95.28544 — https://www.openstreetmap.org/node/14466648189</description>
-</item>
-<item>
-<title>Flock Safety camera in Mississippi</title>
-<link>/#map=17/34.96230/-89.91236&amp;cam=14467079801</link>
-<guid isPermaLink="false">osm-node-14467079801</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>34.96230, -89.91236 — https://www.openstreetmap.org/node/14467079801</description>
-</item>
-<item>
-<title>ALPR camera in Mississippi</title>
-<link>/#map=17/33.46187/-88.85356&amp;cam=14467833491</link>
-<guid isPermaLink="false">osm-node-14467833491</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>33.46187, -88.85356 — https://www.openstreetmap.org/node/14467833491</description>
-</item>
-<item>
-<title>Flock Safety camera in Tennessee</title>
-<link>/#map=17/35.20442/-89.79675&amp;cam=14468430651</link>
-<guid isPermaLink="false">osm-node-14468430651</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>35.20442, -89.79675 — https://www.openstreetmap.org/node/14468430651</description>
-</item>
-<item>
-<title>Flock Safety camera in Texas (Texas Department of Public Safety)</title>
-<link>/#map=17/32.23232/-95.31200&amp;cam=14468786686</link>
-<guid isPermaLink="false">osm-node-14468786686</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>32.23232, -95.31200 — https://www.openstreetmap.org/node/14468786686</description>
-</item>
-<item>
-<title>Flock Safety camera in Texas (Texas Department of Public Safety)</title>
-<link>/#map=17/32.26383/-95.24015&amp;cam=14468796945</link>
-<guid isPermaLink="false">osm-node-14468796945</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>32.26383, -95.24015 — https://www.openstreetmap.org/node/14468796945</description>
-</item>
-<item>
-<title>Flock Safety camera in Oklahoma</title>
-<link>/#map=17/35.36327/-97.50311&amp;cam=14471719901</link>
-<guid isPermaLink="false">osm-node-14471719901</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>35.36327, -97.50311 — https://www.openstreetmap.org/node/14471719901</description>
-</item>
-<item>
-<title>Flock Safety camera in South Carolina</title>
-<link>/#map=17/34.84845/-82.39552&amp;cam=14466246201</link>
-<guid isPermaLink="false">osm-node-14466246201</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>34.84845, -82.39552 — https://www.openstreetmap.org/node/14466246201</description>
-</item>
-<item>
-<title>Flock Safety camera in North Carolina</title>
-<link>/#map=17/35.00105/-83.19960&amp;cam=14467190103</link>
-<guid isPermaLink="false">osm-node-14467190103</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>35.00105, -83.19960 — https://www.openstreetmap.org/node/14467190103</description>
-</item>
-<item>
-<title>Flock Safety camera in Georgia</title>
-<link>/#map=17/34.07195/-83.85116&amp;cam=14468787109</link>
-<guid isPermaLink="false">osm-node-14468787109</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>34.07195, -83.85116 — https://www.openstreetmap.org/node/14468787109</description>
-</item>
-<item>
-<title>Flock Safety camera in Georgia</title>
-<link>/#map=17/34.07194/-83.85127&amp;cam=14468787110</link>
-<guid isPermaLink="false">osm-node-14468787110</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>34.07194, -83.85127 — https://www.openstreetmap.org/node/14468787110</description>
-</item>
-<item>
-<title>ALPR camera in South Carolina</title>
-<link>/#map=17/35.04218/-82.08997&amp;cam=14472156324</link>
-<guid isPermaLink="false">osm-node-14472156324</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>35.04218, -82.08997 — https://www.openstreetmap.org/node/14472156324</description>
-</item>
-<item>
-<title>ALPR camera in Tennessee</title>
-<link>/#map=17/35.86722/-86.36868&amp;cam=14472516339</link>
-<guid isPermaLink="false">osm-node-14472516339</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>35.86722, -86.36868 — https://www.openstreetmap.org/node/14472516339</description>
-</item>
-<item>
-<title>ALPR camera in Tennessee</title>
-<link>/#map=17/35.86717/-86.36882&amp;cam=14472618248</link>
-<guid isPermaLink="false">osm-node-14472618248</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>35.86717, -86.36882 — https://www.openstreetmap.org/node/14472618248</description>
-</item>
-<item>
-<title>Flock Safety camera in South Carolina</title>
-<link>/#map=17/35.04649/-81.81185&amp;cam=14472886201</link>
-<guid isPermaLink="false">osm-node-14472886201</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>35.04649, -81.81185 — https://www.openstreetmap.org/node/14472886201</description>
-</item>
-<item>
-<title>Flock Safety camera in Georgia</title>
-<link>/#map=17/33.43134/-84.17814&amp;cam=14472894703</link>
-<guid isPermaLink="false">osm-node-14472894703</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>33.43134, -84.17814 — https://www.openstreetmap.org/node/14472894703</description>
-</item>
-<item>
-<title>Genetec camera in Tennessee</title>
-<link>/#map=17/35.95831/-86.80262&amp;cam=14472896501</link>
-<guid isPermaLink="false">osm-node-14472896501</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>35.95831, -86.80262 — https://www.openstreetmap.org/node/14472896501</description>
-</item>
-<item>
-<title>Genetec camera in Tennessee</title>
-<link>/#map=17/35.95830/-86.80233&amp;cam=14472896801</link>
-<guid isPermaLink="false">osm-node-14472896801</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>35.95830, -86.80233 — https://www.openstreetmap.org/node/14472896801</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Tennessee</title>
-<link>/#map=17/35.94966/-86.81963&amp;cam=14472910902</link>
-<guid isPermaLink="false">osm-node-14472910902</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>35.94966, -86.81963 — https://www.openstreetmap.org/node/14472910902</description>
-</item>
-<item>
-<title>Genetec camera in North Carolina</title>
-<link>/#map=17/35.78245/-78.78055&amp;cam=14472958001</link>
-<guid isPermaLink="false">osm-node-14472958001</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>35.78245, -78.78055 — https://www.openstreetmap.org/node/14472958001</description>
-</item>
-<item>
-<title>Flock Safety camera in North Carolina</title>
-<link>/#map=17/35.77545/-78.76714&amp;cam=14472963701</link>
-<guid isPermaLink="false">osm-node-14472963701</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>35.77545, -78.76714 — https://www.openstreetmap.org/node/14472963701</description>
-</item>
-<item>
-<title>Motorola Solutions camera in California</title>
-<link>/#map=17/38.67781/-121.36412&amp;cam=14472518801</link>
-<guid isPermaLink="false">osm-node-14472518801</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>38.67781, -121.36412 — https://www.openstreetmap.org/node/14472518801</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Nebraska</title>
-<link>/#map=17/41.23423/-96.37064&amp;cam=14466111901</link>
-<guid isPermaLink="false">osm-node-14466111901</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>41.23423, -96.37064 — https://www.openstreetmap.org/node/14466111901</description>
-</item>
-<item>
-<title>Flock Safety camera in Iowa</title>
-<link>/#map=17/41.66751/-93.75594&amp;cam=14466497501</link>
-<guid isPermaLink="false">osm-node-14466497501</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>41.66751, -93.75594 — https://www.openstreetmap.org/node/14466497501</description>
-</item>
-<item>
-<title>Flock Safety camera in Colorado</title>
-<link>/#map=17/39.95647/-104.98326&amp;cam=14468798716</link>
-<guid isPermaLink="false">osm-node-14468798716</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>39.95647, -104.98326 — https://www.openstreetmap.org/node/14468798716</description>
-</item>
-<item>
-<title>Flock Safety camera in Colorado</title>
-<link>/#map=17/39.95492/-104.98316&amp;cam=14468799068</link>
-<guid isPermaLink="false">osm-node-14468799068</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>39.95492, -104.98316 — https://www.openstreetmap.org/node/14468799068</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Missouri</title>
-<link>/#map=17/38.42222/-94.34340&amp;cam=14471176601</link>
-<guid isPermaLink="false">osm-node-14471176601</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>38.42222, -94.34340 — https://www.openstreetmap.org/node/14471176601</description>
-</item>
-<item>
-<title>Flock Safety camera in Colorado</title>
-<link>/#map=17/39.91418/-104.80996&amp;cam=14473117501</link>
-<guid isPermaLink="false">osm-node-14473117501</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>39.91418, -104.80996 — https://www.openstreetmap.org/node/14473117501</description>
-</item>
-<item>
-<title>Flock Safety camera in Colorado</title>
-<link>/#map=17/39.92168/-104.85312&amp;cam=14473171104</link>
-<guid isPermaLink="false">osm-node-14473171104</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>39.92168, -104.85312 — https://www.openstreetmap.org/node/14473171104</description>
-</item>
-<item>
-<title>Flock Safety camera in Colorado</title>
-<link>/#map=17/39.92168/-104.85314&amp;cam=14473172901</link>
-<guid isPermaLink="false">osm-node-14473172901</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>39.92168, -104.85314 — https://www.openstreetmap.org/node/14473172901</description>
-</item>
-<item>
-<title>Rekor camera in New York (Westchester County Police RTC/Intelligence Regional and National Data Sharing)</title>
-<link>/#map=17/41.05311/-73.72818&amp;cam=14465650656</link>
-<guid isPermaLink="false">osm-node-14465650656</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>41.05311, -73.72818 — https://www.openstreetmap.org/node/14465650656</description>
-</item>
-<item>
-<title>ALPR camera in Maryland</title>
-<link>/#map=17/39.03066/-76.68642&amp;cam=14465884793</link>
-<guid isPermaLink="false">osm-node-14465884793</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>39.03066, -76.68642 — https://www.openstreetmap.org/node/14465884793</description>
-</item>
-<item>
-<title>Axon Enterprise camera in Maryland</title>
-<link>/#map=17/38.96813/-76.95479&amp;cam=14465956861</link>
-<guid isPermaLink="false">osm-node-14465956861</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>38.96813, -76.95479 — https://www.openstreetmap.org/node/14465956861</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Maryland</title>
-<link>/#map=17/38.96796/-76.95464&amp;cam=14465956862</link>
-<guid isPermaLink="false">osm-node-14465956862</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>38.96796, -76.95464 — https://www.openstreetmap.org/node/14465956862</description>
-</item>
-<item>
-<title>Axon Enterprise camera in Maryland</title>
-<link>/#map=17/38.96807/-76.95555&amp;cam=14465956863</link>
-<guid isPermaLink="false">osm-node-14465956863</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>38.96807, -76.95555 — https://www.openstreetmap.org/node/14465956863</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Maryland</title>
-<link>/#map=17/38.96973/-76.95449&amp;cam=14465956864</link>
-<guid isPermaLink="false">osm-node-14465956864</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>38.96973, -76.95449 — https://www.openstreetmap.org/node/14465956864</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Maryland</title>
-<link>/#map=17/38.97009/-76.96011&amp;cam=14465956865</link>
-<guid isPermaLink="false">osm-node-14465956865</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>38.97009, -76.96011 — https://www.openstreetmap.org/node/14465956865</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Maryland</title>
-<link>/#map=17/38.96754/-76.96107&amp;cam=14465956866</link>
-<guid isPermaLink="false">osm-node-14465956866</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>38.96754, -76.96107 — https://www.openstreetmap.org/node/14465956866</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Maryland</title>
-<link>/#map=17/38.96723/-76.95479&amp;cam=14465956867</link>
-<guid isPermaLink="false">osm-node-14465956867</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>38.96723, -76.95479 — https://www.openstreetmap.org/node/14465956867</description>
-</item>
-<item>
-<title>Flock Safety camera in Ohio</title>
-<link>/#map=17/41.46888/-81.91169&amp;cam=14466012601</link>
-<guid isPermaLink="false">osm-node-14466012601</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>41.46888, -81.91169 — https://www.openstreetmap.org/node/14466012601</description>
-</item>
-<item>
-<title>Neology, Inc. camera in Pennsylvania</title>
-<link>/#map=17/40.12664/-74.88224&amp;cam=14466078901</link>
-<guid isPermaLink="false">osm-node-14466078901</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>40.12664, -74.88224 — https://www.openstreetmap.org/node/14466078901</description>
-</item>
-<item>
-<title>Flock Safety camera in Illinois</title>
-<link>/#map=17/42.22545/-87.95456&amp;cam=14466079102</link>
-<guid isPermaLink="false">osm-node-14466079102</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>42.22545, -87.95456 — https://www.openstreetmap.org/node/14466079102</description>
-</item>
-<item>
-<title>Flock Safety camera in New York</title>
-<link>/#map=17/40.86141/-73.72868&amp;cam=14466132301</link>
-<guid isPermaLink="false">osm-node-14466132301</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>40.86141, -73.72868 — https://www.openstreetmap.org/node/14466132301</description>
-</item>
-<item>
-<title>Flock Safety camera in Virginia</title>
-<link>/#map=17/38.95155/-77.52174&amp;cam=14466146501</link>
-<guid isPermaLink="false">osm-node-14466146501</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>38.95155, -77.52174 — https://www.openstreetmap.org/node/14466146501</description>
-</item>
-<item>
-<title>Axis Communications camera in Maryland</title>
-<link>/#map=17/39.27524/-76.56715&amp;cam=14466649500</link>
-<guid isPermaLink="false">osm-node-14466649500</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>39.27524, -76.56715 — https://www.openstreetmap.org/node/14466649500</description>
-</item>
-<item>
-<title>Axis Communications camera in Maryland</title>
-<link>/#map=17/39.03402/-76.68389&amp;cam=14466671761</link>
-<guid isPermaLink="false">osm-node-14466671761</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>39.03402, -76.68389 — https://www.openstreetmap.org/node/14466671761</description>
-</item>
-<item>
-<title>Axis Communications camera in Maryland</title>
-<link>/#map=17/39.03423/-76.68422&amp;cam=14466671762</link>
-<guid isPermaLink="false">osm-node-14466671762</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>39.03423, -76.68422 — https://www.openstreetmap.org/node/14466671762</description>
-</item>
-<item>
-<title>Axis Communications camera in Maryland</title>
-<link>/#map=17/39.03473/-76.68487&amp;cam=14466671763</link>
-<guid isPermaLink="false">osm-node-14466671763</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>39.03473, -76.68487 — https://www.openstreetmap.org/node/14466671763</description>
-</item>
-<item>
-<title>Flock Safety camera in Ohio</title>
-<link>/#map=17/39.95068/-82.68253&amp;cam=14466700201</link>
-<guid isPermaLink="false">osm-node-14466700201</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>39.95068, -82.68253 — https://www.openstreetmap.org/node/14466700201</description>
-</item>
-<item>
-<title>Axis Communications camera in Maryland</title>
-<link>/#map=17/39.27524/-76.56684&amp;cam=14466700301</link>
-<guid isPermaLink="false">osm-node-14466700301</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>39.27524, -76.56684 — https://www.openstreetmap.org/node/14466700301</description>
-</item>
-<item>
-<title>Axis Communications camera in Maryland</title>
-<link>/#map=17/39.27528/-76.56580&amp;cam=14466700302</link>
-<guid isPermaLink="false">osm-node-14466700302</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>39.27528, -76.56580 — https://www.openstreetmap.org/node/14466700302</description>
-</item>
-<item>
-<title>Flock Safety camera in New York</title>
-<link>/#map=17/40.84080/-73.86298&amp;cam=14467057901</link>
-<guid isPermaLink="false">osm-node-14467057901</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>40.84080, -73.86298 — https://www.openstreetmap.org/node/14467057901</description>
-</item>
-<item>
-<title>Flock Safety camera in New York</title>
-<link>/#map=17/40.84078/-73.86317&amp;cam=14467058201</link>
-<guid isPermaLink="false">osm-node-14467058201</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>40.84078, -73.86317 — https://www.openstreetmap.org/node/14467058201</description>
-</item>
-<item>
-<title>Flock Safety camera in Maryland</title>
-<link>/#map=17/38.58505/-76.91930&amp;cam=14467720601</link>
-<guid isPermaLink="false">osm-node-14467720601</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>38.58505, -76.91930 — https://www.openstreetmap.org/node/14467720601</description>
-</item>
-<item>
-<title>Flock Safety camera in Maryland</title>
-<link>/#map=17/38.60550/-76.89599&amp;cam=14467725701</link>
-<guid isPermaLink="false">osm-node-14467725701</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>38.60550, -76.89599 — https://www.openstreetmap.org/node/14467725701</description>
-</item>
-<item>
-<title>Flock Safety camera in Maryland</title>
-<link>/#map=17/38.60688/-76.88970&amp;cam=14467725801</link>
-<guid isPermaLink="false">osm-node-14467725801</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>38.60688, -76.88970 — https://www.openstreetmap.org/node/14467725801</description>
-</item>
-<item>
-<title>Motorola Solutions camera in Illinois</title>
-<link>/#map=17/41.90399/-87.62879&amp;cam=14467969601</link>
-<guid isPermaLink="false">osm-node-14467969601</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>41.90399, -87.62879 — https://www.openstreetmap.org/node/14467969601</description>
-</item>
-<item>
-<title>Flock Safety camera in Illinois</title>
-<link>/#map=17/41.63003/-87.54870&amp;cam=14468266201</link>
-<guid isPermaLink="false">osm-node-14468266201</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>41.63003, -87.54870 — https://www.openstreetmap.org/node/14468266201</description>
-</item>
-<item>
-<title>Flock Safety camera in West Virginia</title>
-<link>/#map=17/38.47542/-81.37759&amp;cam=14468429401</link>
-<guid isPermaLink="false">osm-node-14468429401</guid>
-<pubDate>Wed, 09 Dec 2026 21:28:21 GMT</pubDate>
-<description>38.47542, -81.37759 — https://www.openstreetmap.org/node/14468429401</description>
 </item>
 </channel></rss>
